@@ -1,1 +1,1 @@
-I like building things, exploring new tools and learning whatever the next project needs. I'm also a bit obsessed with upgrading my workflow.
+ If you've got an idea that sounds crazy and need someone to make it happen, hit me up! I'm open to summer internships, research and hackathons.
